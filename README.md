@@ -30,4 +30,6 @@ Debido a que la métricas utilizadas son avanzadas y no muy conocidas, procedo a
 
 **Índice De Proactividad De Juego:** Mide el nivel de protagonismo de un equipo, basado en la cantidad de pases profundos que dan y reciben y ppda y pdda rival. Mientras mas alto esten en comparación a sus rivales de liga durante la temporada en pases profundos hechos y en ppda rival mas alto será el índice, mientras mas cercano a cero esté el equipo en ppda y en pases profundos permitidos mas alto será el índice. 
  Este tiene un componente ofensivo y uno defensivo, el ofensivo se calculca como:
- $$Comp_{Of} = \frac{\left( \frac{\text{Pases Profundos}}{\text{Máx}_{\text{L,T}}(\text{Pases Profundos})} + \frac{\text{PPDA Rival}}{\text{Máx}_{\text{L,T}}(\text{PPDA Rival})} \right)}{2}$$
+$$
+\text{ICP} = \left( \frac{\text{Goles a Favor}}{\text{xG}} \times \frac{\text{xGA}}{\text{Goles en Contra}} \right) \times 100
+$$
