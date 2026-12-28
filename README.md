@@ -29,7 +29,24 @@ Debido a que la métricas utilizadas son avanzadas y no muy conocidas, procedo a
 **Índice De Conversión Y Prevención":** Se calcula como la multiplicacion entre la división de los goles hechos y los goles esperados con la division entre los goles esperados recibidos y los goles recibidos. La idea de este índice es medir como rinden en las áreas los equipos, de formas tal que si un equipo mete mas goles de los esperados aumenta el indice (se lee que tienen muy buenos delanteros ya que son muy eficientes para hacer goles) y si reciben menos goles de los esperados pasa lo mismo (se lee que tienen un gran arquero o muy buenos defensas ya que evitan recibir goles de ocasiones muy buenas).
 
 **Índice De Proactividad De Juego:** Mide el nivel de protagonismo de un equipo, basado en la cantidad de pases profundos que dan y reciben y ppda y pdda rival. Mientras mas alto esten en comparación a sus rivales de liga durante la temporada en pases profundos hechos y en ppda rival mas alto será el índice, mientras mas cercano a cero esté el equipo en ppda y en pases profundos permitidos mas alto será el índice. 
- Este tiene un componente ofensivo y uno defensivo, el ofensivo se calculca como:
-$$
-\text{ICP} = \left( \frac{\text{Goles a Favor}}{\text{xG}} \times \frac{\text{xGA}}{\text{Goles en Contra}} \right) \times 100
-$$
+ Este tiene un componente ofensivo y uno defensivo:
+##### Componente Ofensivo (Comp_Of):
+Consolida la verticalidad de la posesión y la permisividad de presión que el rival ejerce sobre nuestro equipo:
+
+<p align="center">
+  <strong>Comp_Of = [ ( Pases Profundos / Máx_L,T(Pases Profundos) ) + ( PPDA Rival / Máx_L,T(PPDA Rival) ) ] / 2</strong>
+</p>
+
+##### Componente Defensivo (Comp_Def):
+Establece la pasividad defensiva según el volumen de pases permitidos antes de recuperar la pelota (PPDA) y los pases al área permitidos:
+
+<p align="center">
+  <strong>Comp_Def = [ ( PPDA / Máx_L,T(PPDA) ) + ( Pases Profundos Permitidos / Máx_L,T(Pases Profundos Permitidos) ) ] / 2</strong>
+</p>
+
+##### Consolidación Final (IPJ):
+Dado que un valor alto de pasividad defensiva (Comp_Def) representa un estilo reactivo, se sustrae de 1 para transformarlo en proactividad y se promedia formalmente con el espectro ofensivo:
+
+<p align="center">
+  <strong>IPJ = [ ( Comp_Of + (1 - Comp_Def) ) / 2 ] × 100</strong>
+</p>
