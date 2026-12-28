@@ -11,3 +11,12 @@ En este proyecto se hará un analisis profundo sobre 6 ligas del futbol europeo 
 - **Nombre / fuente:** Kaggle
 - **Link de descarga:** https://www.kaggle.com/datasets/slehkyi/extended-football-stats-for-european-leagues-xg?resource=download
 - **Descripción:** El archivo posee variabilidad de datos y registros de los equipos de las 6 principales ligas europeas (Alemania,Francia,España,Inglaterra,Italia y Rusia) desde la temporada 2014/15 hasta la temporada 2019/2020
+
+## Informacion del proyecto
+**1:** La limpieza del archivo, el analisis exploratorio y parte del trabajo de visualizacion se realiza en codigo python. Dentro de cada celda del codigo se detalla en comentarios que hace el mismo, aparte habrá una celda de texto debajo de cada grafico y de algunas celdas de codigo con una breve conclusión del resultado. Adjunto el archivo dentro del proyecto
+**2:** La otra parte de la visualización se realiza en Power BI mediante un dashboard adjuntado en el proyecto
+**3:** Las conclusiones del proyecto se detallarán al final del archivo de codigo python en una celda de texto
+
+## Explicación detallada sobre las métricas utilizadas en el análisis
+Debido a que la métricas utilizadas son avanzadas y no muy conocidas, procedo a explicar que es y que mide cada métrica de esta indole.
+**Goles Esperados (xG):** Mide la calidad de las ocaciones de gol creadas, donde cada ocación tiene un porcentaje de probabilidad de ser gol siempre menor al 100% (ninguna jugada por mas clara que sea te grantiza que va a ser gol); esta columna es la suma de todos los goles esperados de cada ocacion de cada equipo en cada temporada. Goles esperados en contra (xGa) es lo mismo pero en vez de con las ocaciones que uno crea con las ocaciones que le crean.
