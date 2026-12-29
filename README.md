@@ -1,11 +1,11 @@
 # Analisis de Datos Futbol Europeo 
 En este proyecto se hará un analisis profundo sobre 6 ligas del futbol europeo entre la temporada 2014/15 y la temporada 2019/20. Este analisis se realiza en base a metricas avanzadas del deporte y a los registros detallados de los equipos en las temporadas con datos
 ## Objetivos de la investigacón
-**Pregunta:1** Que relacion existe entre la efectividad y la posicion en la tabla del equipo? cual de las dos es un mejor indicativo de la posicion del equipo
+**Pregunta:1** Que relacion existe entre el índice de conversión y prevención (ICP) y la posición en la tabla del equipo? Y entre la diferencdia de goles esperados con la posición? cual de las dos es un mejor indicativo de la posicion del equipo
 
 **Pregunta 2:** Que relacion existe entre ppda y pases profundos permitidos con la cantidad de goles esperados recibidos? Y entre los ppda rival y pases profundos dados con los goles esperados generados?
 
-**Pregunta 3:** las conclusiones de la pregunta 1 y 2 cambian en funcion de la liga? Si es asi cuanto?
+**Pregunta 3:** las conclusiones de la pregunta 1 cambian en funcion de la liga? Si es asi cuanto?
 
 ## Informacion del archivo
 - **Nombre / fuente:** Kaggle
@@ -28,7 +28,7 @@ Debido a que la métricas utilizadas son avanzadas y no muy conocidas, procedo a
 
 **Índice De Conversión Y Prevención":** Se calcula como la multiplicacion entre la división de los goles hechos y los goles esperados con la division entre los goles esperados recibidos y los goles recibidos. La idea de este índice es medir como rinden en las áreas los equipos, de formas tal que si un equipo mete mas goles de los esperados aumenta el indice (se lee que tienen muy buenos delanteros ya que son muy eficientes para hacer goles) y si reciben menos goles de los esperados pasa lo mismo (se lee que tienen un gran arquero o muy buenos defensas ya que evitan recibir goles de ocasiones muy buenas).
 
-**Índice De Proactividad De Juego:** Mide el nivel de protagonismo de un equipo, basado en la cantidad de pases profundos que dan y reciben y ppda y pdda rival. Mientras mas alto esten en comparación a sus rivales de liga durante la temporada en pases profundos hechos y en ppda rival mas alto será el índice, mientras mas cercano a cero esté el equipo en ppda y en pases profundos permitidos mas alto será el índice. 
+**Índice De Proactividad De Juego:** Mide el nivel de protagonismo de un equipo, basado en la cantidad de pases profundos que dan y reciben y ppda y pdda rival. Mientras mas alto esten en comparación a sus rivales de liga durante la temporada en pases profundos hechos y en ppda rival mas alto será el índice, mientras mas cercano a cero esté el equipo en ppda y en pases profundos permitidos mas alto será el índice.  
  Este tiene un componente ofensivo y uno defensivo:
 ##### Componente Ofensivo (Comp_Of):
 Consolida la verticalidad de la posesión y la permisividad de presión que el rival ejerce sobre nuestro equipo:
@@ -50,3 +50,5 @@ Dado que un valor alto de pasividad defensiva (Comp_Def) representa un estilo re
 <p align="center">
   <strong>IPJ = [ ( Comp_Of + (1 - Comp_Def) ) / 2 ] × 100</strong>
 </p>
+
+Este índice lo creé para agrupar los datos de ppda y los de pases profundos con la diferencia de goles esperados para hacer un analisis bivariado entre ambas variables y asi responder la pregunta 2 en un gráfico
