@@ -51,4 +51,4 @@ Dado que un valor alto de pasividad defensiva (Comp_Def) representa un estilo re
   <strong>IPJ = [ ( Comp_Of + (1 - Comp_Def) ) / 2 ] × 100</strong>
 </p>
 
-Este índice lo creé para agrupar los datos de ppda y los de pases profundos con la diferencia de goles esperados para hacer un analisis bivariado entre ambas variables y asi responder la pregunta 2 en un gráfico
+Este índice lo creé para agrupar los datos de ppda y los de pases profundos para compararlos con la diferencia de goles esperados y hacer un analisis bivariado entre ambas variables y asi responder la pregunta 2 en un gráfico.
