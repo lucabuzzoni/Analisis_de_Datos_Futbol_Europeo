@@ -1,3 +1,7 @@
+
+Autor: Luca Buzzoni
+cohorte: 186376
+Curso: Herramientas Basicas Para El Analisis De Datos
 # Analisis de Datos Futbol Europeo 
 En este proyecto se hará un analisis profundo sobre 6 ligas del futbol europeo entre la temporada 2014/15 y la temporada 2019/20. Este analisis se realiza en base a metricas avanzadas del deporte y a los registros detallados de los equipos en las temporadas con datos
 ## Objetivos de la investigacón
@@ -52,3 +56,5 @@ Dado que un valor alto de pasividad defensiva (Comp_Def) representa un estilo re
 </p>
 
 Este índice lo creé para agrupar los datos de ppda y los de pases profundos para compararlos con la diferencia de goles esperados y hacer un analisis bivariado entre ambas variables y asi responder la pregunta 2 en un gráfico.
+
+Autor: Luca Buzzoni
